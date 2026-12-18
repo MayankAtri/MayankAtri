@@ -1,8 +1,8 @@
 # Mayank Atri
 
-**AI-native software engineer · Full-stack & backend**
+**Forward Deployed Engineer · Full-Stack & AI**
 
-I build developer tools and full-stack applications in TypeScript. I use **Claude Code** and **OpenAI Codex** to write code. I decide what to build, design the architecture, review the changes, and test how the system behaves when things go wrong.
+I build software that fits into existing workflows. My projects range from a Node.js SDK that gives developers control over feature releases to a tool that turns prescription images into structured data for review. I work across the stack, from React interfaces and TypeScript APIs to deployment and monitoring.
 
 ## FlagPilot
 
@@ -23,4 +23,4 @@ Two questions shaped the design.
 | [WorldFlightSim](https://github.com/MayankAtri/arcade-flight-simulator) | A browser flight simulator that runs physics at 60 Hz independently of the rendering frame rate. [Fly the demo](https://arcade-flight-simulator.vercel.app/) |
 | [HealNet](https://github.com/MayankAtri/Heal-Net) | An educational demo that uses Gemini Vision to extract medicine names, dosages and timing from prescription images for review. [Try the demo](https://heal-net-two.vercel.app/) |
 
-I’m open to full-stack and backend engineering roles where coding agents are part of everyday development. [Connect on LinkedIn](https://www.linkedin.com/in/mayank-atri-b61595302/)
+I’m open to forward deployed, full-stack and backend engineering roles. [Connect on LinkedIn](https://www.linkedin.com/in/mayank-atri-b61595302/)
